@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Recount Text Website</title>
+
+  <style>
+    *{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background: linear-gradient(135deg, #5b2c83, #8e44ad, #c39bd3);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 30px;
+    }
+
+    .container{
+      max-width: 850px;
+      background: rgba(255,255,255,0.12);
+      backdrop-filter: blur(10px);
+      padding: 40px;
+      border-radius: 25px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+      color: white;
+      animation: fadeIn 1.5s ease;
+    }
+
+    h1{
+      text-align: center;
+      font-size: 40px;
+      margin-bottom: 10px;
+      color: #f5d7ff;
+    }
+
+    h2{
+      text-align: center;
+      font-size: 24px;
+      margin-bottom: 30px;
+      color: #fbeaff;
+    }
+
+    p{
+      font-size: 17px;
+      line-height: 1.9;
+      text-align: justify;
+      margin-bottom: 20px;
+    }
+
+    .highlight{
+      color: #ffd6ff;
+      font-weight: bold;
+    }
+
+    footer{
+      text-align: center;
+      margin-top: 30px;
+      font-size: 14px;
+      color: #f3d9ff;
+      border-top: 1px solid rgba(255,255,255,0.3);
+      padding-top: 15px;
+    }
+
+    @keyframes fadeIn{
+      from{
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to{
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media(max-width: 768px){
+      .container{
+        padding: 25px;
+      }
+
+      h1{
+        font-size: 30px;
+      }
+
+      h2{
+        font-size: 20px;
+      }
+
+      p{
+        font-size: 15px;
+      }
+    }
+
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    
+    <h1>Recount Text</h1>
+    <h2>My Experience Creating a Website</h2>
+
+    <p>
+      Last month, I created a website project for a school assignment. 
+      At first, I was very excited because I wanted to make a cool and attractive website. 
+      I started by designing the layout, writing HTML and CSS code, and adding some features using JavaScript.
+    </p>
+
+    <p>
+      However, during the process, I faced many challenges. 
+      One of the biggest problems was <span class="highlight">code errors</span>. 
+      Sometimes the website did not appear because there were mistakes in the HTML structure or missing brackets in the CSS and JavaScript code. 
+      I also once wrote the wrong file name, so the CSS was not connected and the website layout became messy.
+    </p>
+
+    <p>
+      In addition, some features did not work as I expected. 
+      For example, the navigation bar could not be clicked, images did not appear, and the responsive layout looked untidy on smaller screens. 
+      I had to check the code line by line to find the mistakes.
+    </p>
+
+    <p>
+      Even though I often felt tired and struggled during the process, I did not give up. 
+      I tried to find solutions on the internet, watched tutorials, and fixed the code step by step. 
+      After several revisions and improvements, the website was finally completed successfully.
+    </p>
+
+    <p>
+      From this experience, I learned to be more patient, careful, and persistent when facing problems while creating a website.
+    </p>
+
+    <footer>
+      © 2026 | Website Design by Febriela Syalwa
+    </footer>
+
+  </div>
+
+</body>
+</html>
